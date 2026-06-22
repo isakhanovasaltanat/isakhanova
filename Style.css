@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: fill;
+    border: 2px solid #2c1e1e;
+}
+
+.hero h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2c1e1e;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #555;
+    font-weight: 400;
+}
+
+section {
+    width: 100%;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: 0.5s;
+}
+
+section:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+section h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2c1e1e;
+}
+
+section p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.contacts ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contacts li {
+    margin-bottom: 10px;
+}
+
+.contacts a {
+    text-decoration: none;
+    color: #26085f;
+    font-weight: 500;
+}
+
+.contacts a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: auto;
+    font-size: 14px;
+    color: #777;
+}
